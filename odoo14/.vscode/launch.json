@@ -1,0 +1,22 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Attach to Odoo 14 (Docker debugpy)",
+      "type": "python",
+      "request": "attach",
+      "connect": { "host": "127.0.0.1", "port": 5678 },
+      "justMyCode": false,
+      "pathMappings": [
+        {
+          "localRoot": "/home/ppz/dev/scalara/odoo/core/14/SCALARA_ODOO14_STABLE_ODOO",
+          "remoteRoot": "/usr/lib/python3/dist-packages/odoo"
+        },
+        {
+          "localRoot": "/home/ppz/dev/scalara/odoo/custom_addons/14/scl_addons",
+          "remoteRoot": "/mnt/scl-addons"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+FROM dockerlledesma/evo_odoo14prod:latest
+
+# Python 3.7 => debugpy 1.6.7 es el pin correcto
+RUN python3 -m pip install --upgrade pip setuptools wheel && \
+    pip3 install --no-cache-dir debugpy==1.6.7 watchdog==2.1.9
+
